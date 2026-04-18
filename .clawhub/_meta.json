@@ -1,0 +1,14 @@
+{
+  "name": "technical-eval",
+  "displayName": "Technical Eval",
+  "version": "1.0.0",
+  "author": "Vincent Lau",
+  "license": "MIT",
+  "publishedAt": "2026-04-18",
+  "updatedAt": "2026-04-18",
+  "status": "active",
+  "category": "analysis",
+  "tags": ["technical", "analysis", "deep-dive"],
+  "downloads": 0,
+  "stars": 0
+}
